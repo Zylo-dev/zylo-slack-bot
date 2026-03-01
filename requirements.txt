@@ -1,0 +1,7 @@
+slack-bolt
+slack-sdk
+groq
+requests
+beautifulsoup4
+duckduckgo-search
+python-dotenv
